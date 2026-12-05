@@ -20,16 +20,16 @@ keybind = super+shift+k=new_split:up
 keybind = super+shift+l=new_split:right
 
 # Navigate between splits
-keybind = super+h=goto_split:left
-keybind = super+j=goto_split:down
-keybind = super+k=goto_split:up
-keybind = super+l=goto_split:right
+keybind = performable:super+h=goto_split:left
+keybind = performable:super+j=goto_split:down
+keybind = performable:super+k=goto_split:up
+keybind = performable:super+l=goto_split:right
 
 # Scroll up and down
 keybind = super+u=scroll_page_up
 keybind = super+d=scroll_page_down
 
-keybind = super+;=clear_screen
+keybind = performable:super+;=clear_screen
 keybind = super+f=text:\x06
 keybind = super+shift+e=equalize_splits
 
